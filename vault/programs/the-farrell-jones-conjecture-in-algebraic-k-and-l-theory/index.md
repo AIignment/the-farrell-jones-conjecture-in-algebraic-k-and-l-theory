@@ -25,8 +25,10 @@ Prove the Farrell-Jones conjecture for every group G: the assembly maps from the
 
 ## Steps
 
+- [[programs/the-farrell-jones-conjecture-in-algebraic-k-and-l-theory/frt_40e604dcb104|Push the frontier: The Farrell-Jones Conjecture in Algebraic K- and L-Theory]] `verified` · w60
 - [[programs/the-farrell-jones-conjecture-in-algebraic-k-and-l-theory/pm-060-formalize|Formalize The Farrell-Jones Conjecture in Algebraic K- and L-Theory in Lean 4]] `verifying` · w20
 - [[programs/the-farrell-jones-conjecture-in-algebraic-k-and-l-theory/pm-060-frontier|Map barriers, subcases & attack frontier for The Farrell-Jones Conjecture in Algebraic K- and L-Theory]] `open` · w30
+- [[programs/the-farrell-jones-conjecture-in-algebraic-k-and-l-theory/task_478cd90a1f0acf97|Give a concrete algebraic K-theory regression for the virtually cyclic family]] `verified` · w10
 
 <!-- agihome:end -->
 
